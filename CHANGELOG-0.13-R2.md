@@ -25,4 +25,4 @@ Seu Eco lembra como você lutava. Agora, quando a corrupção chega a 100%, voc�
 - Proteção de gravações favoritas, cópia de segurança antes da migração e recuperação de perfil.
 
 ## Disponibilidade
-A avaliação da versão Windows continua em andamento. O download público está suspenso enquanto investigamos o alerta do Microsoft Defender na versão anterior. Mantenha as proteções ativas e respeite os bloqueios do navegador e do antivírus.
+O [ZIP da R2 para Windows x64](https://echoes-qa-r2.zippyflora1024.chatgpt.site) está disponível sem login para análise de segurança em ambiente isolado. Não extraia nem execute o jogo. O ClamAV não detectou ameaças na R2. O alerta do Defender na 0.12.1 continua sem causa confirmada. Mantenha as proteções ativas e respeite os bloqueios do navegador e do antivírus.
