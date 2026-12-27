@@ -1,5 +1,5 @@
 # Echoes of Ruin
-**Flow Enterprise · Roguelike incremental 2D para PC · Alpha 0.15-dev r2**
+**Flow Enterprise · Roguelike incremental 2D para PC**
 
 ![Um Eco cobre o avanço do guerreiro na Caldeira](midia/015-r2/destaque.webp)
 
@@ -9,7 +9,17 @@ Os Ecos repetem seus movimentos, esquivas e ataques. Se você trocou de arma no 
 
 **[Assistir ou baixar o corte de 15 segundos](https://raw.githubusercontent.com/plataformarederenan-creator/echoes-of-ruin/main/midia/015-r2/flow.mp4)**
 
-## Três cenas da Alpha
+## Em desenvolvimento · Alpha 0.16
+
+Quando seu Eco esquiva ou solta um pulso, ele pode deixar um selo na arena. Atravesse a marca com uma esquiva para disparar uma salva. Se estiver cercado, use o pulso à distância para interceptar um tiro.
+
+[**Ver as duas escolhas em 8 segundos**](https://raw.githubusercontent.com/plataformarederenan-creator/echoes-of-ruin/main/midia/016-dev/selos.mp4) · Captura no Godot com comandos programados, sem áudio.
+
+| A marca na arena | A vida que deixou a marca |
+| --- | --- |
+| ![Selo e Eco em combate](midia/016-dev/selo.png) | ![Evidências e afinidade do Berserker](midia/016-dev/vinculos.png) |
+
+## Três cenas da Alpha 0.15-dev r2
 
 | Fogo cruzado | A Caldeira | O Primeiro Esquecido |
 | :---: | :---: | :---: |
