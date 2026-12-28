@@ -1,0 +1,14 @@
+FLOW ENTERPRISE • Echoes of Ruin • Alpha 0.18 Awakening
+Edição experimental para Windows 7 SP1 de 32 bits
+
+Requer GPU e driver com suporte a OpenGL 3.3. Requer processador x86 com SSE2.
+Versão de teste exportada com Godot 4.3 e o renderizador de compatibilidade.
+O jogo foi testado em Linux com Godot 4.3. Pendente teste nativo no Windows 7.
+O Windows 7 está fora de suporte. Prefira um sistema com atualizações de segurança.
+
+1. Com o jogo fechado, faça backup de %APPDATA%\Godot\app_userdata\Echoes of Ruin se já tiver um perfil.
+2. Extraia todo o ZIP em uma pasta nova. Mantenha EchoesOfRuin.exe e EchoesOfRuin.pck juntos.
+3. Abra EchoesOfRuin.exe. Se houver alerta de segurança, interrompa. Não desative o antivírus nem baixe DLLs avulsas.
+4. Para relatar falhas, informe a mensagem completa, arquitetura do Windows, placa de vídeo e versão do driver.
+
+A edição Legacy conserva a jogabilidade da prévia 1 e usa uma versão anterior da engine.
